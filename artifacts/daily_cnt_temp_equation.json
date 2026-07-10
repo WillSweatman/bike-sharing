@@ -1,0 +1,9 @@
+{
+  "model_name": "daily_cnt_from_temp_linear",
+  "feature": "temp",
+  "target": "cnt",
+  "intercept": 1214.6421190294013,
+  "slope": 6640.7099985486375,
+  "r2": 0.3937487313729241,
+  "rmse": 1507.3222136111615
+}
